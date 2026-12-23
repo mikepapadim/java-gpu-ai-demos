@@ -52,7 +52,7 @@ Apple silicon: the Metal driver is included in most of them, but the newer demos
 | <img src="logos/langchain4j.png" height="36" alt=""> <img src="logos/jinfer.png" height="36" alt=""> | [LangChain4j](https://docs.langchain4j.dev), jinfer | The language model, inside the same process |
 | <img src="logos/jitnn.svg" height="36" alt=""> | [jitNN](https://github.com/beestream-ai/jitNN) | The neural networks and classical machine learning: building, training, running |
 | <img src="logos/tornadovm.png" height="36" alt=""> | [TornadoVM](https://github.com/beehive-lab/TornadoVM) | The GPU: compiles Java methods to GPU kernels while the program runs |
-| <img src="logos/duke.svg" height="36" alt=""> | [OpenJDK 25](https://openjdk.org), [Project Leyden](https://openjdk.org/projects/leyden/) | The JVM. With an AOT cache, the page of six of these demos is up in 0.15 to 0.21 s |
+| Java | [OpenJDK 25](https://openjdk.org), [Project Leyden](https://openjdk.org/projects/leyden/) | The JVM. With an AOT cache, the page of six of these demos is up in 0.15 to 0.21 s |
 | <img src="logos/jbang.png" height="36" alt=""> | [JBang](https://www.jbang.dev) | The start: one command, nothing to clone |
 
 Which demo uses what:

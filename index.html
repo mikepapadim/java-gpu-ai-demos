@@ -11,7 +11,7 @@
 <meta property="og:url" content="https://mikepapadim.github.io/java-gpu-ai-demos/">
 <meta property="og:image" content="https://mikepapadim.github.io/java-gpu-ai-demos/media/poster.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="logos/duke.svg">
+<link rel="icon" href="logos/tornadovm.png">
 <style>
 * { box-sizing: border-box; }
 body { margin: 0 auto; max-width: 1240px; padding: 40px 24px 60px; background: #05070c; color: #e8edf7; font: 17px/1.5 Ubuntu, system-ui, sans-serif; }
@@ -45,13 +45,16 @@ footer { margin-top: 48px; color: #8c98ad; font-size: 14px; }
 <article><a href="https://github.com/mikepapadim/doodle-search"><img src="media/doodle-search.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/doodle-search">Doodle Search</a></h3><p>While you draw, the GPU looks through a million doodles for the closest ones, in about a millisecond.</p><code>jbang doodles@mikepapadim/doodle-search</code></div></article>
 <article><a href="https://github.com/mikepapadim/inferno4j"><img src="media/inferno4j.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/inferno4j">Inferno4j</a></h3><p>A shooter where every picture is ray traced. Lamps throw shadows, fireballs light up the corridor, and a neural network cleans the light. Levels and pictures from <a href="https://freedoom.github.io">Freedoom</a>.</p><code>jbang inferno@mikepapadim/inferno4j</code></div></article>
 </section>
+<h2 id="inferno4j">Inferno4j, with sound</h2>
+<p>Every picture is ray traced by Java code on the GPU, and a neural network cleans the light. <a href="https://github.com/mikepapadim/inferno4j#how-it-works">How it works</a></p>
+<video src="media/inferno4j.mp4" poster="media/inferno4j.jpg" controls preload="none" playsinline></video>
 <h2>The full Java stack</h2>
 <section class="stack">
 <div><span><img src="logos/quarkus.svg" alt=""><img src="logos/micronaut.png" alt=""></span><b><a href="https://quarkus.io">Quarkus</a>, <a href="https://micronaut.io">Micronaut</a></b>The web app: pages and live WebSockets</div>
 <div><span><img src="logos/langchain4j.png" alt=""><img src="logos/jinfer.png" alt=""></span><b><a href="https://docs.langchain4j.dev">LangChain4j</a>, jinfer</b>The language model, inside the same process</div>
 <div><span><img src="logos/jitnn.svg" alt=""></span><b><a href="https://github.com/beestream-ai/jitNN">jitNN</a></b>The neural networks and classical machine learning: building, training, running</div>
 <div><span><img src="logos/tornadovm.png" alt=""></span><b><a href="https://github.com/beehive-lab/TornadoVM">TornadoVM</a></b>The GPU: compiles Java methods to GPU kernels while the program runs</div>
-<div><span><img src="logos/duke.svg" alt=""></span><b><a href="https://openjdk.org">OpenJDK 25</a>, <a href="https://openjdk.org/projects/leyden/">Project Leyden</a></b>The JVM. With an AOT cache, the page of six of these demos is up in 0.15 to 0.21 s</div>
+<div><span>Java</span><b><a href="https://openjdk.org">OpenJDK 25</a>, <a href="https://openjdk.org/projects/leyden/">Project Leyden</a></b>The JVM. With an AOT cache, the page of six of these demos is up in 0.15 to 0.21 s</div>
 <div><span><img src="logos/jbang.png" alt=""></span><b><a href="https://www.jbang.dev">JBang</a></b>The start: one command, nothing to clone</div>
 </section>
 <footer><p>Source and details: <a href="https://github.com/mikepapadim/java-gpu-ai-demos">github.com/mikepapadim/java-gpu-ai-demos</a>. More: <a href="https://github.com/beehive-lab/TornadoVM/discussions/1489">curated TornadoVM demos</a>.<br>
