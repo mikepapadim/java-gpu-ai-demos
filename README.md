@@ -27,7 +27,7 @@ Click one for its source and how it works.
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/doodle-search"><img src="media/doodle-search.gif" alt="Doodle Search" width="100%"></a><br><b><a href="https://github.com/mikepapadim/doodle-search">Doodle Search</a></b><br>While you draw, the GPU looks through a million doodles for the closest ones, in about a millisecond.<br><code>jbang doodles@mikepapadim/doodle-search</code></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/mikepapadim/inferno4j"><img src="media/inferno4j.gif" alt="Inferno4j" width="100%"></a><br><b><a href="https://github.com/mikepapadim/inferno4j">Inferno4j</a></b><br>A shooter where every picture is ray traced. Lamps throw shadows, fireballs light up the corridor, and Java does all of it.<br><code>jbang inferno@mikepapadim/inferno4j</code></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/inferno4j"><img src="media/inferno4j.gif" alt="Inferno4j" width="100%"></a><br><b><a href="https://github.com/mikepapadim/inferno4j">Inferno4j</a></b><br>A shooter where every picture is ray traced. Lamps throw shadows, fireballs light up the corridor, and a neural network cleans the light.<br><code>jbang inferno@mikepapadim/inferno4j</code></td>
 </tr>
 </table>
 
@@ -68,7 +68,7 @@ Which demo uses what:
 | [Boundary Battle](https://github.com/mikepapadim/boundary-battle) | OpenJDK, Quarkus, jitNN, TornadoVM |
 | [Finish My Doodle](https://github.com/mikepapadim/finish-my-doodle) | OpenJDK, Quarkus, jitNN, TornadoVM |
 | [Doodle Search](https://github.com/mikepapadim/doodle-search) | OpenJDK, Micronaut, jitNN, TornadoVM |
-| [Inferno4j](https://github.com/mikepapadim/inferno4j) | OpenJDK, Quarkus, TornadoVM; no neural network |
+| [Inferno4j](https://github.com/mikepapadim/inferno4j) | OpenJDK, Quarkus, jitNN, TornadoVM |
 
 In *Hologram*, the network was trained by others in Python ([Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2)); Java runs it.
 
