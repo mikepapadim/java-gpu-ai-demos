@@ -1,0 +1,82 @@
+# AI on the GPU, all of it in Java
+
+Nine demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.
+
+[![A tour of the nine demos and of the frameworks below them](media/java-ai-stack.gif)](https://mikepapadim.github.io/java-gpu-ai-demos/)
+
+**[Watch the video](https://mikepapadim.github.io/java-gpu-ai-demos/)** (68 seconds, no sound), or [download it](media/java-ai-stack.mp4). The recordings are real sessions, sped up.
+
+## The demos
+
+Click one for its source and how it works.
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/jhive"><img src="media/jhive.gif" alt="jHive" width="100%"></a><br><b><a href="https://github.com/mikepapadim/jhive">jHive</a></b><br>A million particles. Draw a shape and they become it, or type a wish and a language model in the same process moves them.<br><code>jbang jhive@mikepapadim/jhive</code></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/hologram"><img src="media/hologram.gif" alt="Hologram" width="100%"></a><br><b><a href="https://github.com/mikepapadim/hologram">Hologram</a></b><br>Your webcam in 3D. A neural network looks at an ordinary picture and sees how far away everything is.<br><code>jbang hologram@mikepapadim/hologram</code></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/learn-to-walk"><img src="media/learn-to-walk.gif" alt="Learn to Walk" width="100%"></a><br><b><a href="https://github.com/mikepapadim/learn-to-walk">Learn to Walk</a></b><br>Paint a body out of muscles and watch it learn to walk. 2,048 creatures try at once; nobody shows them how.<br><code>jbang walk@mikepapadim/learn-to-walk</code></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/dream-arcade"><img src="media/dream-arcade.gif" alt="Dream Arcade" width="100%"></a><br><b><a href="https://github.com/mikepapadim/dream-arcade">Dream Arcade</a></b><br>A brick game with no game code. A neural network imagines every frame while you play.<br><code>jbang dream@mikepapadim/dream-arcade</code></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/living-pictures"><img src="media/living-pictures.gif" alt="Living Pictures" width="100%"></a><br><b><a href="https://github.com/mikepapadim/living-pictures">Living Pictures</a></b><br>Every dot is a cell that sees only its neighbours. Together they grow a creature, and heal it when you cut it.<br><code>jbang living@mikepapadim/living-pictures</code></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/watch-it-learn"><img src="media/watch-it-learn.gif" alt="Watch It Learn" width="100%"></a><br><b><a href="https://github.com/mikepapadim/watch-it-learn">Watch It Learn</a></b><br>Two neural networks learn your picture by heart while you watch, and you see what single neurons see.<br><code>jbang learn@mikepapadim/watch-it-learn</code></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/boundary-battle"><img src="media/boundary-battle.gif" alt="Boundary Battle" width="100%"></a><br><b><a href="https://github.com/mikepapadim/boundary-battle">Boundary Battle</a></b><br>Paint coloured dots. Six ways to learn, from a decision tree to a neural network, colour in the rest.<br><code>jbang battle@mikepapadim/boundary-battle</code></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/finish-my-doodle"><img src="media/finish-my-doodle.gif" alt="Finish My Doodle" width="100%"></a><br><b><a href="https://github.com/mikepapadim/finish-my-doodle">Finish My Doodle</a></b><br>Draw a circle and say "cat". A neural network finishes your drawing in twelve ways.<br><code>jbang finish@mikepapadim/finish-my-doodle</code></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/doodle-search"><img src="media/doodle-search.gif" alt="Doodle Search" width="100%"></a><br><b><a href="https://github.com/mikepapadim/doodle-search">Doodle Search</a></b><br>While you draw, the GPU looks through a million doodles for the closest ones, in about a millisecond.<br><code>jbang doodles@mikepapadim/doodle-search</code></td>
+</tr>
+</table>
+
+## Run one
+
+With [JBang](https://www.jbang.dev/download/), without cloning anything. For example:
+
+```bash
+jbang hologram@mikepapadim/hologram
+```
+
+Then open the address that it prints. You need Linux x86-64, an NVIDIA GPU with its driver, and the CUDA toolkit. The README of each demo says which
+versions, and what it downloads. JBang fetches the JDK. TornadoVM comes from Maven Central, so there is no SDK to install.
+
+Apple silicon: the Metal driver is included in most of them, but the newer demos have not been tested on a Mac. Reports are welcome.
+
+## The stack
+
+| | | |
+|---|---|---|
+| <img src="logos/quarkus.svg" height="36" alt=""> <img src="logos/micronaut.png" height="36" alt=""> | [Quarkus](https://quarkus.io), [Micronaut](https://micronaut.io) | The web app: pages and live WebSockets |
+| <img src="logos/langchain4j.png" height="36" alt=""> <img src="logos/jinfer.png" height="36" alt=""> | [LangChain4j](https://docs.langchain4j.dev), jinfer | The language model, inside the same process |
+| <img src="logos/jitnn.svg" height="36" alt=""> | [jitNN](https://github.com/beestream-ai/jitNN) | The neural networks and classical machine learning: building, training, running |
+| <img src="logos/tornadovm.png" height="36" alt=""> | [TornadoVM](https://github.com/beehive-lab/TornadoVM) | The GPU: compiles Java methods to GPU kernels while the program runs |
+| <img src="logos/duke.svg" height="36" alt=""> | [OpenJDK 25](https://openjdk.org), [Project Leyden](https://openjdk.org/projects/leyden/) | The JVM. With an AOT cache, the page of six of these demos is up in 0.15 to 0.21 s |
+| <img src="logos/jbang.png" height="36" alt=""> | [JBang](https://www.jbang.dev) | The start: one command, nothing to clone |
+
+Which demo uses what:
+
+| Demo | Frameworks |
+|---|---|
+| [jHive](https://github.com/mikepapadim/jhive) | OpenJDK, Quarkus, LangChain4j, jinfer, jitNN, TornadoVM |
+| [Hologram](https://github.com/mikepapadim/hologram) | OpenJDK, Quarkus, jitNN, TornadoVM |
+| [Learn to Walk](https://github.com/mikepapadim/learn-to-walk) | OpenJDK, Quarkus, jitNN, TornadoVM |
+| [Dream Arcade](https://github.com/mikepapadim/dream-arcade) | OpenJDK, Quarkus, jitNN, TornadoVM |
+| [Living Pictures](https://github.com/mikepapadim/living-pictures) | OpenJDK, Quarkus, jitNN, TornadoVM |
+| [Watch It Learn](https://github.com/mikepapadim/watch-it-learn) | OpenJDK, Quarkus, jitNN, TornadoVM |
+| [Boundary Battle](https://github.com/mikepapadim/boundary-battle) | OpenJDK, Quarkus, jitNN, TornadoVM |
+| [Finish My Doodle](https://github.com/mikepapadim/finish-my-doodle) | OpenJDK, Quarkus, jitNN, TornadoVM |
+| [Doodle Search](https://github.com/mikepapadim/doodle-search) | OpenJDK, Micronaut, jitNN, TornadoVM |
+
+In *Hologram*, the network was trained by others in Python ([Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2)); Java runs it.
+
+## More
+
+- [Curated demos](https://github.com/beehive-lab/TornadoVM/discussions/1489): all public TornadoVM demos, also for LLMs, CUDA libraries and existing Java libraries.
+- Make your own: [TornadoVM](https://github.com/beehive-lab/TornadoVM) and [jitNN](https://github.com/beestream-ai/jitNN).
+
+## License and credits
+
+The text and the recordings are under the [Apache License 2.0](LICENSE), except for what belongs to others:
+
+- The llama in the recordings of *Hologram* is from [Caminandes 3: Llamigos](https://studio.blender.org/films/caminandes-3/), © Blender Foundation, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); it is shown changed.
+- *Under the Wave off Kanagawa* by Hokusai and *The Starry Night* by Van Gogh are in the public domain.
+- The logos belong to their projects and only show what the demos are built with. These projects do not endorse the demos.
