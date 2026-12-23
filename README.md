@@ -1,10 +1,10 @@
 # AI on the GPU, all of it in Java
 
-Nine demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.
+Ten demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.
 
-[![A tour of the nine demos and of the frameworks below them](media/java-ai-stack.gif)](https://mikepapadim.github.io/java-gpu-ai-demos/)
+[![A tour of nine of the demos and of the frameworks below them](media/java-ai-stack.gif)](https://mikepapadim.github.io/java-gpu-ai-demos/)
 
-**[Watch the video](https://mikepapadim.github.io/java-gpu-ai-demos/)** (68 seconds, no sound), or [download it](media/java-ai-stack.mp4). The recordings are real sessions, sped up.
+**[Watch the video](https://mikepapadim.github.io/java-gpu-ai-demos/)** (68 seconds, no sound; made before Inferno4j, which has [its own](media/inferno4j.mp4)), or [download it](media/java-ai-stack.mp4). The recordings are real sessions, sped up.
 
 ## The demos
 
@@ -25,6 +25,9 @@ Click one for its source and how it works.
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/boundary-battle"><img src="media/boundary-battle.gif" alt="Boundary Battle" width="100%"></a><br><b><a href="https://github.com/mikepapadim/boundary-battle">Boundary Battle</a></b><br>Paint coloured dots. Six ways to learn, from a decision tree to a neural network, colour in the rest.<br><code>jbang battle@mikepapadim/boundary-battle</code></td>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/finish-my-doodle"><img src="media/finish-my-doodle.gif" alt="Finish My Doodle" width="100%"></a><br><b><a href="https://github.com/mikepapadim/finish-my-doodle">Finish My Doodle</a></b><br>Draw a circle and say "cat". A neural network finishes your drawing in twelve ways.<br><code>jbang finish@mikepapadim/finish-my-doodle</code></td>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/doodle-search"><img src="media/doodle-search.gif" alt="Doodle Search" width="100%"></a><br><b><a href="https://github.com/mikepapadim/doodle-search">Doodle Search</a></b><br>While you draw, the GPU looks through a million doodles for the closest ones, in about a millisecond.<br><code>jbang doodles@mikepapadim/doodle-search</code></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/inferno4j"><img src="media/inferno4j.gif" alt="Inferno4j" width="100%"></a><br><b><a href="https://github.com/mikepapadim/inferno4j">Inferno4j</a></b><br>A shooter where every picture is ray traced. Lamps throw shadows, fireballs light up the corridor, and Java does all of it.<br><code>jbang inferno@mikepapadim/inferno4j</code></td>
 </tr>
 </table>
 
@@ -65,8 +68,11 @@ Which demo uses what:
 | [Boundary Battle](https://github.com/mikepapadim/boundary-battle) | OpenJDK, Quarkus, jitNN, TornadoVM |
 | [Finish My Doodle](https://github.com/mikepapadim/finish-my-doodle) | OpenJDK, Quarkus, jitNN, TornadoVM |
 | [Doodle Search](https://github.com/mikepapadim/doodle-search) | OpenJDK, Micronaut, jitNN, TornadoVM |
+| [Inferno4j](https://github.com/mikepapadim/inferno4j) | OpenJDK, Quarkus, TornadoVM; no neural network |
 
 In *Hologram*, the network was trained by others in Python ([Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2)); Java runs it.
+
+The levels, pictures and sounds in *Inferno4j* are from [Freedoom](https://freedoom.github.io); its licence is in [NOTICE](NOTICE).
 
 ## More
 
