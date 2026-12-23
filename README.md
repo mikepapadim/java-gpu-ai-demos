@@ -42,7 +42,7 @@ jbang hologram@mikepapadim/hologram
 Then open the address that it prints. You need Linux x86-64, an NVIDIA GPU with its driver, and the CUDA toolkit. The README of each demo says which
 versions, and what it downloads. JBang fetches the JDK. TornadoVM comes from Maven Central, so there is no SDK to install.
 
-Apple silicon: the Metal driver is included in most of them, but the newer demos have not been tested on a Mac. Reports are welcome.
+Apple silicon: the Metal driver is included in most of them, and [Inferno4j](https://github.com/mikepapadim/inferno4j) is tested on an M4 Pro. The other newer demos have not been tested on a Mac. Reports are welcome.
 
 ## The stack
 
