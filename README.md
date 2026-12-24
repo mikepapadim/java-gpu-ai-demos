@@ -1,10 +1,10 @@
 # AI on the GPU, all of it in Java
 
-Ten demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.
+Thirteen demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.
 
 [![A tour of nine of the demos and of the frameworks below them](media/java-ai-stack.gif)](https://mikepapadim.github.io/java-gpu-ai-demos/)
 
-**[Watch the video](https://mikepapadim.github.io/java-gpu-ai-demos/)** (68 seconds, no sound; made before Inferno4j, which has [its own](media/inferno4j.mp4)), or [download it](media/java-ai-stack.mp4). The recordings are real sessions, sped up.
+**[Watch the video](https://mikepapadim.github.io/java-gpu-ai-demos/)** (68 seconds, no sound; made before the four newest demos; Inferno4j has [its own](media/inferno4j.mp4)), or [download it](media/java-ai-stack.mp4). The recordings are real sessions, sped up.
 
 ## The demos
 
@@ -28,6 +28,11 @@ Click one for its source and how it works.
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/inferno4j"><img src="media/inferno4j.gif" alt="Inferno4j" width="100%"></a><br><b><a href="https://github.com/mikepapadim/inferno4j">Inferno4j</a></b><br>A shooter where every picture is ray traced. Lamps throw shadows, fireballs light up the corridor, and a neural network cleans the light.<br><code>jbang inferno@mikepapadim/inferno4j</code></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/spot-the-flaw"><img src="media/spot-the-flaw.gif" alt="Spot the Flaw" width="100%"></a><br><b><a href="https://github.com/mikepapadim/spot-the-flaw">Spot the Flaw</a></b><br>Show it eight good parts. It has never seen a bad one, and finds them anyway: what is missing, broken or bitten, and where.<br><code>jbang flaw@mikepapadim/spot-the-flaw</code></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/shape-the-wind"><img src="media/shape-the-wind.gif" alt="Shape the Wind" width="100%"></a><br><b><a href="https://github.com/mikepapadim/shape-the-wind">Shape the Wind</a></b><br>Draw anything and see the wind around it. Press a button, and your drawing bends itself into something with less drag, measured.<br><code>jbang wind@mikepapadim/shape-the-wind</code></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/ask-the-city"><img src="media/ask-the-city.gif" alt="Ask the City" width="100%"></a><br><b><a href="https://github.com/mikepapadim/ask-the-city">Ask the City</a></b><br>Ask a year of New York taxi trips a question, in your own words. A language model and a search through 43 million trips, on your own GPU.<br><code>jbang city@mikepapadim/ask-the-city</code></td>
 </tr>
 </table>
 
@@ -49,7 +54,7 @@ Apple silicon: the Metal driver is included in most of them, and [Inferno4j](htt
 | | | |
 |---|---|---|
 | <img src="logos/quarkus.svg" height="36" alt=""> <img src="logos/micronaut.png" height="36" alt=""> | [Quarkus](https://quarkus.io), [Micronaut](https://micronaut.io) | The web app: pages and live WebSockets |
-| <img src="logos/langchain4j.png" height="36" alt=""> <img src="logos/jinfer.png" height="36" alt=""> | [LangChain4j](https://docs.langchain4j.dev), jinfer | The language model, inside the same process |
+| <img src="logos/langchain4j.png" height="36" alt=""> <img src="logos/jinfer.png" height="36" alt=""> | [LangChain4j](https://docs.langchain4j.dev), jinfer, [jitLLM](https://github.com/beehive-lab/jitllm) | The language models, inside the same process |
 | <img src="logos/jitnn.svg" height="36" alt=""> | [jitNN](https://github.com/beestream-ai/jitNN) | The neural networks and classical machine learning: building, training, running |
 | <img src="logos/tornadovm.png" height="36" alt=""> | [TornadoVM](https://github.com/beehive-lab/TornadoVM) | The GPU: compiles Java methods to GPU kernels while the program runs |
 | Java | [OpenJDK 25](https://openjdk.org), [Project Leyden](https://openjdk.org/projects/leyden/) | The JVM. With an AOT cache, the page of six of these demos is up in 0.15 to 0.21 s |
@@ -69,8 +74,11 @@ Which demo uses what:
 | [Finish My Doodle](https://github.com/mikepapadim/finish-my-doodle) | OpenJDK, Quarkus, jitNN, TornadoVM |
 | [Doodle Search](https://github.com/mikepapadim/doodle-search) | OpenJDK, Micronaut, jitNN, TornadoVM |
 | [Inferno4j](https://github.com/mikepapadim/inferno4j) | OpenJDK, Quarkus, jitNN, TornadoVM |
+| [Spot the Flaw](https://github.com/mikepapadim/spot-the-flaw) | OpenJDK, Quarkus, jitNN, TornadoVM |
+| [Shape the Wind](https://github.com/mikepapadim/shape-the-wind) | OpenJDK, Quarkus, jitNN, TornadoVM |
+| [Ask the City](https://github.com/mikepapadim/ask-the-city) | OpenJDK, Quarkus, LangChain4j, jitLLM, TornadoVM |
 
-In *Hologram*, the network was trained by others in Python ([Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2)); Java runs it.
+In *Hologram*, the network was trained by others in Python ([Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2)); Java runs it. The same is true of [DINOv2](https://github.com/facebookresearch/dinov2) in *Spot the Flaw* and [Qwen3](https://github.com/QwenLM/Qwen3) in *Ask the City*. The network of *Shape the Wind* was trained in Java.
 
 The levels, pictures and sounds in *Inferno4j* are from [Freedoom](https://freedoom.github.io); its licence is in [NOTICE](NOTICE).
 
@@ -84,5 +92,7 @@ The levels, pictures and sounds in *Inferno4j* are from [Freedoom](https://freed
 The text and the recordings are under the [Apache License 2.0](LICENSE), except for what belongs to others:
 
 - The llama in the recordings of *Hologram* is from [Caminandes 3: Llamigos](https://studio.blender.org/films/caminandes-3/), © Blender Foundation, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); it is shown changed.
+- The parts in the recordings of *Spot the Flaw* are from [VisA](https://github.com/amazon-science/spot-diff), © Amazon, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); they are shown changed.
+- The map in *Ask the City* is made from public data of New York City, which does not endorse the demo.
 - *Under the Wave off Kanagawa* by Hokusai and *The Starry Night* by Van Gogh are in the public domain.
 - The logos belong to their projects and only show what the demos are built with. These projects do not endorse the demos.

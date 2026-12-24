@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI on the GPU, all of it in Java</title>
-<meta name="description" content="Ten demos that you can touch, built with OpenJDK, Quarkus, jitNN and TornadoVM.">
+<meta name="description" content="Thirteen demos that you can touch, built with OpenJDK, Quarkus, jitNN and TornadoVM.">
 <meta property="og:title" content="AI on the GPU, all of it in Java">
-<meta property="og:description" content="Ten demos that you can touch, built with OpenJDK, Quarkus, jitNN and TornadoVM.">
+<meta property="og:description" content="Thirteen demos that you can touch, built with OpenJDK, Quarkus, jitNN and TornadoVM.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mikepapadim.github.io/java-gpu-ai-demos/">
 <meta property="og:image" content="https://mikepapadim.github.io/java-gpu-ai-demos/media/poster.jpg">
@@ -29,7 +29,7 @@ footer { margin-top: 48px; color: #8c98ad; font-size: 14px; }
 </head>
 <body>
 <h1>AI on the GPU. <em>All of it in Java.</em></h1>
-<p>Ten demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.</p>
+<p>Thirteen demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.</p>
 <video src="media/java-ai-stack.mp4" poster="media/poster.jpg" controls muted autoplay loop playsinline></video>
 <h2>The demos</h2>
 <p>Each starts with one command. You need Linux x86-64, an NVIDIA GPU with the CUDA toolkit, and <a href="https://www.jbang.dev/download/">JBang</a>. Inferno4j also runs on Macs with Apple silicon.</p>
@@ -44,6 +44,9 @@ footer { margin-top: 48px; color: #8c98ad; font-size: 14px; }
 <article><a href="https://github.com/mikepapadim/finish-my-doodle"><img src="media/finish-my-doodle.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/finish-my-doodle">Finish My Doodle</a></h3><p>Draw a circle and say &quot;cat&quot;. A neural network finishes your drawing in twelve ways.</p><code>jbang finish@mikepapadim/finish-my-doodle</code></div></article>
 <article><a href="https://github.com/mikepapadim/doodle-search"><img src="media/doodle-search.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/doodle-search">Doodle Search</a></h3><p>While you draw, the GPU looks through a million doodles for the closest ones, in about a millisecond.</p><code>jbang doodles@mikepapadim/doodle-search</code></div></article>
 <article><a href="https://github.com/mikepapadim/inferno4j"><img src="media/inferno4j.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/inferno4j">Inferno4j</a></h3><p>A shooter where every picture is ray traced. Lamps throw shadows, fireballs light up the corridor, and a neural network cleans the light. Levels and pictures from <a href="https://freedoom.github.io">Freedoom</a>.</p><code>jbang inferno@mikepapadim/inferno4j</code></div></article>
+<article><a href="https://github.com/mikepapadim/spot-the-flaw"><img src="media/spot-the-flaw.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/spot-the-flaw">Spot the Flaw</a></h3><p>Show it eight good parts. It has never seen a bad one, and finds them anyway: what is missing, broken or bitten, and where.</p><code>jbang flaw@mikepapadim/spot-the-flaw</code></div></article>
+<article><a href="https://github.com/mikepapadim/shape-the-wind"><img src="media/shape-the-wind.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/shape-the-wind">Shape the Wind</a></h3><p>Draw anything and see the wind around it. Press a button, and your drawing bends itself into something with less drag, measured.</p><code>jbang wind@mikepapadim/shape-the-wind</code></div></article>
+<article><a href="https://github.com/mikepapadim/ask-the-city"><img src="media/ask-the-city.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/ask-the-city">Ask the City</a></h3><p>Ask a year of New York taxi trips a question, in your own words. A language model and a search through 43 million trips, on your own GPU.</p><code>jbang city@mikepapadim/ask-the-city</code></div></article>
 </section>
 <h2 id="inferno4j">Inferno4j, with sound</h2>
 <p>Every picture is ray traced by Java code on the GPU, and a neural network cleans the light. <a href="https://github.com/mikepapadim/inferno4j#how-it-works">How it works</a></p>
@@ -51,13 +54,13 @@ footer { margin-top: 48px; color: #8c98ad; font-size: 14px; }
 <h2>The full Java stack</h2>
 <section class="stack">
 <div><span><img src="logos/quarkus.svg" alt=""><img src="logos/micronaut.png" alt=""></span><b><a href="https://quarkus.io">Quarkus</a>, <a href="https://micronaut.io">Micronaut</a></b>The web app: pages and live WebSockets</div>
-<div><span><img src="logos/langchain4j.png" alt=""><img src="logos/jinfer.png" alt=""></span><b><a href="https://docs.langchain4j.dev">LangChain4j</a>, jinfer</b>The language model, inside the same process</div>
+<div><span><img src="logos/langchain4j.png" alt=""><img src="logos/jinfer.png" alt=""></span><b><a href="https://docs.langchain4j.dev">LangChain4j</a>, jinfer, <a href="https://github.com/beehive-lab/jitllm">jitLLM</a></b>The language models, inside the same process</div>
 <div><span><img src="logos/jitnn.svg" alt=""></span><b><a href="https://github.com/beestream-ai/jitNN">jitNN</a></b>The neural networks and classical machine learning: building, training, running</div>
 <div><span><img src="logos/tornadovm.png" alt=""></span><b><a href="https://github.com/beehive-lab/TornadoVM">TornadoVM</a></b>The GPU: compiles Java methods to GPU kernels while the program runs</div>
 <div><span>Java</span><b><a href="https://openjdk.org">OpenJDK 25</a>, <a href="https://openjdk.org/projects/leyden/">Project Leyden</a></b>The JVM. With an AOT cache, the page of six of these demos is up in 0.15 to 0.21 s</div>
 <div><span><img src="logos/jbang.png" alt=""></span><b><a href="https://www.jbang.dev">JBang</a></b>The start: one command, nothing to clone</div>
 </section>
 <footer><p>Source and details: <a href="https://github.com/mikepapadim/java-gpu-ai-demos">github.com/mikepapadim/java-gpu-ai-demos</a>. More: <a href="https://github.com/beehive-lab/TornadoVM/discussions/1489">curated TornadoVM demos</a>.<br>
-Recordings are real sessions, sped up. Llama: <a href="https://studio.blender.org/films/caminandes-3/">Caminandes 3</a>, © Blender Foundation, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, changed. Logos belong to their projects, which do not endorse the demos.</p></footer>
+Recordings are real sessions, sped up. Llama: <a href="https://studio.blender.org/films/caminandes-3/">Caminandes 3</a>, © Blender Foundation, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, changed. Parts in Spot the Flaw: <a href="https://github.com/amazon-science/spot-diff">VisA</a>, © Amazon, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, changed. Logos belong to their projects, which do not endorse the demos.</p></footer>
 </body>
 </html>
