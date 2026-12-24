@@ -39,7 +39,7 @@ Click one for its source and how it works.
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/next-strike"><img src="media/next-strike.gif" alt="Next Strike" width="100%"></a><br><b><a href="https://github.com/mikepapadim/next-strike">Next Strike</a></b><br>A thunderstorm over Athens, as a satellite saw it: clouds in 3D on a turning Earth, and every place that lightning lit. A forecast is being tested.<br><code>jbang strike@mikepapadim/next-strike</code></td>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/cut-me-a-trailer"><img src="media/cut-me-a-trailer.gif" alt="Cut Me a Trailer" width="100%"></a><br><b><a href="https://github.com/mikepapadim/cut-me-a-trailer">Cut Me a Trailer</a></b><br>Name any kind of film, and two seconds later a real one has a trailer for it. One network looks, a language model directs, the titles stand behind the actors, and a voice on the CPU reads them.<br><code>jbang trailer@mikepapadim/cut-me-a-trailer</code></td>
-<td width="33%" valign="top"><a href="https://github.com/mikepapadim/darkroom"><img src="media/darkroom.gif" alt="Darkroom" width="100%"></a><br><b><a href="https://github.com/mikepapadim/darkroom">Darkroom</a></b><br>Describe a photograph, and watch it develop: rough and red first, then sharp, at 1024 x 1024. The image model FLUX.2 klein 4B, run by Java.<br><code>jbang darkroom@mikepapadim/darkroom</code></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/darkroom"><img src="media/darkroom.gif" alt="Darkroom" width="100%"></a><br><b><a href="https://github.com/mikepapadim/darkroom">Darkroom</a></b><br>Describe a photograph, and watch it develop: rough and red first, then sharp, at 1024 x 1024. The image model FLUX.2 klein 4B, run by Java. A language model on the CPU helps with the words.<br><code>jbang darkroom@mikepapadim/darkroom</code></td>
 </tr>
 </table>
 
@@ -88,7 +88,7 @@ Which demo uses what:
 | [Talk of the Sky](https://github.com/mikepapadim/talk-of-the-sky) | OpenJDK, Quarkus, jitNN, TornadoVM |
 | [Next Strike](https://github.com/mikepapadim/next-strike) | OpenJDK, Quarkus, TornadoVM; jitNN for the forecast |
 | [Cut Me a Trailer](https://github.com/mikepapadim/cut-me-a-trailer) | OpenJDK, Quarkus, LangChain4j, jitLLM, jitNN, TornadoVM, [jinfer](https://github.com/qxoticai/qxotic) |
-| [Darkroom](https://github.com/mikepapadim/darkroom) | OpenJDK, Quarkus, jitNN, TornadoVM |
+| [Darkroom](https://github.com/mikepapadim/darkroom) | OpenJDK, Quarkus, LangChain4j, jitNN, TornadoVM, [jinfer](https://github.com/qxoticai/qxotic) |
 
 In *Hologram*, the network was trained by others in Python ([Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2)); Java runs it. The same is true of [DINOv2](https://github.com/facebookresearch/dinov2) in *Spot the Flaw*, [Qwen3](https://github.com/QwenLM/Qwen3) in *Ask the City*, *Cut Me a Trailer* and *Darkroom*, [FLUX.2 klein](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) in *Darkroom*, [CLIP](https://github.com/openai/CLIP), Depth Anything V2 and [Inflect](https://github.com/owenawsong/Inflect) in *Cut Me a Trailer*, and [MiniLM](https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2) in *Talk of the Sky*. The networks of *Shape the Wind* and *Rain Ahead* were trained in Java.
 
