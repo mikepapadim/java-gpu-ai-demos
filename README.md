@@ -37,7 +37,7 @@ Click one for its source and how it works.
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/talk-of-the-sky"><img src="media/talk-of-the-sky.gif" alt="Talk of the Sky" width="100%"></a><br><b><a href="https://github.com/mikepapadim/talk-of-the-sky">Talk of the Sky</a></b><br>What the world writes on Bluesky right now, as a night sky. A neural network reads each post, and it lands next to those that mean the same, in any language.<br><code>jbang sky@mikepapadim/talk-of-the-sky</code></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/mikepapadim/next-strike"><img src="media/next-strike.gif" alt="Next Strike" width="100%"></a><br><b><a href="https://github.com/mikepapadim/next-strike">Next Strike</a></b><br>A thunderstorm over Athens, as a satellite saw it: clouds in 3D on a turning Earth, and every place that lightning lit. A forecast is being tested.<br><code>jbang strike@mikepapadim/next-strike</code></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/next-strike"><img src="media/next-strike.gif" alt="Next Strike" width="100%"></a><br><b><a href="https://github.com/mikepapadim/next-strike">Next Strike</a></b><br>Where will lightning strike in the next hour? A neural network marks it on a 3D globe, for a thunderstorm over Athens that a satellite recorded.<br><code>jbang strike@mikepapadim/next-strike</code></td>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/cut-me-a-trailer"><img src="media/cut-me-a-trailer.gif" alt="Cut Me a Trailer" width="100%"></a><br><b><a href="https://github.com/mikepapadim/cut-me-a-trailer">Cut Me a Trailer</a></b><br>Name any kind of film, and two seconds later a real one has a trailer for it. One network looks, a language model directs, the titles stand behind the actors, and a voice on the CPU reads them.<br><code>jbang trailer@mikepapadim/cut-me-a-trailer</code></td>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/darkroom"><img src="media/darkroom.gif" alt="Darkroom" width="100%"></a><br><b><a href="https://github.com/mikepapadim/darkroom">Darkroom</a></b><br>Describe a photograph, and watch it develop: rough and red first, then sharp, at 1024 x 1024. Then change it by a sentence: "make it winter". The image model FLUX.2 klein 4B, run by Java. A language model on the CPU helps with the words.<br><code>jbang darkroom@mikepapadim</code></td>
 </tr>
@@ -86,7 +86,7 @@ Which demo uses what:
 | [Ask the City](https://github.com/mikepapadim/ask-the-city) | OpenJDK, Quarkus, LangChain4j, jitLLM, TornadoVM |
 | [Rain Ahead](https://github.com/mikepapadim/rain-ahead) | OpenJDK, Quarkus, jitNN, TornadoVM |
 | [Talk of the Sky](https://github.com/mikepapadim/talk-of-the-sky) | OpenJDK, Quarkus, jitNN, TornadoVM |
-| [Next Strike](https://github.com/mikepapadim/next-strike) | OpenJDK, Quarkus, TornadoVM; jitNN for the forecast |
+| [Next Strike](https://github.com/mikepapadim/next-strike) | OpenJDK, Quarkus, TornadoVM, jitNN |
 | [Cut Me a Trailer](https://github.com/mikepapadim/cut-me-a-trailer) | OpenJDK, Quarkus, LangChain4j, jitLLM, jitNN, TornadoVM, [jinfer](https://github.com/qxoticai/qxotic) |
 | [Darkroom](https://github.com/mikepapadim/darkroom) | OpenJDK, Quarkus, LangChain4j, jitNN, TornadoVM, [jinfer](https://github.com/qxoticai/qxotic) |
 
