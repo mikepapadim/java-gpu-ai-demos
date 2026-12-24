@@ -1,10 +1,10 @@
 # AI on the GPU, all of it in Java
 
-Thirteen demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.
+Fourteen demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.
 
 [![A tour of nine of the demos and of the frameworks below them](media/java-ai-stack.gif)](https://mikepapadim.github.io/java-gpu-ai-demos/)
 
-**[Watch the video](https://mikepapadim.github.io/java-gpu-ai-demos/)** (68 seconds, no sound; made before the four newest demos; Inferno4j has [its own](media/inferno4j.mp4)), or [download it](media/java-ai-stack.mp4). The recordings are real sessions, sped up.
+**[Watch the video](https://mikepapadim.github.io/java-gpu-ai-demos/)** (68 seconds, no sound; made before the five newest demos; Inferno4j has [its own](media/inferno4j.mp4)), or [download it](media/java-ai-stack.mp4). The recordings are real sessions, sped up.
 
 ## The demos
 
@@ -33,6 +33,7 @@ Click one for its source and how it works.
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/ask-the-city"><img src="media/ask-the-city.gif" alt="Ask the City" width="100%"></a><br><b><a href="https://github.com/mikepapadim/ask-the-city">Ask the City</a></b><br>Ask a year of New York taxi trips a question, in your own words. A language model and a search through 43 million trips, on your own GPU.<br><code>jbang city@mikepapadim/ask-the-city</code></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/rain-ahead"><img src="media/rain-ahead.gif" alt="Rain Ahead" width="100%"></a><br><b><a href="https://github.com/mikepapadim/rain-ahead">Rain Ahead</a></b><br>Pick a storm, or the radar of right now. A neural network imagines eight possible next hours out of noise.<br><code>jbang rain@mikepapadim/rain-ahead</code></td>
 </tr>
 </table>
 
@@ -77,8 +78,9 @@ Which demo uses what:
 | [Spot the Flaw](https://github.com/mikepapadim/spot-the-flaw) | OpenJDK, Quarkus, jitNN, TornadoVM |
 | [Shape the Wind](https://github.com/mikepapadim/shape-the-wind) | OpenJDK, Quarkus, jitNN, TornadoVM |
 | [Ask the City](https://github.com/mikepapadim/ask-the-city) | OpenJDK, Quarkus, LangChain4j, jitLLM, TornadoVM |
+| [Rain Ahead](https://github.com/mikepapadim/rain-ahead) | OpenJDK, Quarkus, jitNN, TornadoVM |
 
-In *Hologram*, the network was trained by others in Python ([Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2)); Java runs it. The same is true of [DINOv2](https://github.com/facebookresearch/dinov2) in *Spot the Flaw* and [Qwen3](https://github.com/QwenLM/Qwen3) in *Ask the City*. The network of *Shape the Wind* was trained in Java.
+In *Hologram*, the network was trained by others in Python ([Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2)); Java runs it. The same is true of [DINOv2](https://github.com/facebookresearch/dinov2) in *Spot the Flaw* and [Qwen3](https://github.com/QwenLM/Qwen3) in *Ask the City*. The networks of *Shape the Wind* and *Rain Ahead* were trained in Java.
 
 The levels, pictures and sounds in *Inferno4j* are from [Freedoom](https://freedoom.github.io); its licence is in [NOTICE](NOTICE).
 
@@ -93,6 +95,6 @@ The text and the recordings are under the [Apache License 2.0](LICENSE), except 
 
 - The llama in the recordings of *Hologram* is from [Caminandes 3: Llamigos](https://studio.blender.org/films/caminandes-3/), © Blender Foundation, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); it is shown changed.
 - The parts in the recordings of *Spot the Flaw* are from [VisA](https://github.com/amazon-science/spot-diff), © Amazon, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); they are shown changed.
-- The map in *Ask the City* is made from public data of New York City, which does not endorse the demo.
+- The radar pictures in *Rain Ahead* are made from public data of NOAA, and the map in *Ask the City* from public data of New York City. Neither endorses the demos.
 - *Under the Wave off Kanagawa* by Hokusai and *The Starry Night* by Van Gogh are in the public domain.
 - The logos belong to their projects and only show what the demos are built with. These projects do not endorse the demos.
