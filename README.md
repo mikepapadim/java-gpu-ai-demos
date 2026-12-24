@@ -1,10 +1,10 @@
 # AI on the GPU, all of it in Java
 
-Sixteen demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.
+Seventeen demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.
 
 [![A tour of nine of the demos and of the frameworks below them](media/java-ai-stack.gif)](https://mikepapadim.github.io/java-gpu-ai-demos/)
 
-**[Watch the video](https://mikepapadim.github.io/java-gpu-ai-demos/)** (68 seconds, no sound; made before the seven newest demos; Inferno4j has [its own](media/inferno4j.mp4)), or [download it](media/java-ai-stack.mp4). The recordings are real sessions, sped up.
+**[Watch the video](https://mikepapadim.github.io/java-gpu-ai-demos/)** (68 seconds, no sound; made before the eight newest demos; [Inferno4j](media/inferno4j.mp4) and [Cut Me a Trailer](media/cut-me-a-trailer.mp4) have their own, with sound), or [download it](media/java-ai-stack.mp4). The recordings are real sessions, most of them sped up.
 
 ## The demos
 
@@ -38,6 +38,7 @@ Click one for its source and how it works.
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/next-strike"><img src="media/next-strike.gif" alt="Next Strike" width="100%"></a><br><b><a href="https://github.com/mikepapadim/next-strike">Next Strike</a></b><br>A thunderstorm over Athens, as a satellite saw it: clouds in 3D on a turning Earth, and every place that lightning lit. A forecast is in training.<br><code>jbang strike@mikepapadim/next-strike</code></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/cut-me-a-trailer"><img src="media/cut-me-a-trailer.gif" alt="Cut Me a Trailer" width="100%"></a><br><b><a href="https://github.com/mikepapadim/cut-me-a-trailer">Cut Me a Trailer</a></b><br>Name any kind of film, and two seconds later a real one has a trailer for it. One network looks, a language model directs, and the titles stand behind the actors.<br><code>jbang trailer@mikepapadim/cut-me-a-trailer</code></td>
 </tr>
 </table>
 
@@ -85,8 +86,9 @@ Which demo uses what:
 | [Rain Ahead](https://github.com/mikepapadim/rain-ahead) | OpenJDK, Quarkus, jitNN, TornadoVM |
 | [Talk of the Sky](https://github.com/mikepapadim/talk-of-the-sky) | OpenJDK, Quarkus, jitNN, TornadoVM |
 | [Next Strike](https://github.com/mikepapadim/next-strike) | OpenJDK, Quarkus, TornadoVM; jitNN for the forecast |
+| [Cut Me a Trailer](https://github.com/mikepapadim/cut-me-a-trailer) | OpenJDK, Quarkus, LangChain4j, jitLLM, jitNN, TornadoVM |
 
-In *Hologram*, the network was trained by others in Python ([Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2)); Java runs it. The same is true of [DINOv2](https://github.com/facebookresearch/dinov2) in *Spot the Flaw*, [Qwen3](https://github.com/QwenLM/Qwen3) in *Ask the City*, and [MiniLM](https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2) in *Talk of the Sky*. The networks of *Shape the Wind* and *Rain Ahead* were trained in Java.
+In *Hologram*, the network was trained by others in Python ([Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2)); Java runs it. The same is true of [DINOv2](https://github.com/facebookresearch/dinov2) in *Spot the Flaw*, [Qwen3](https://github.com/QwenLM/Qwen3) in *Ask the City* and *Cut Me a Trailer*, [CLIP](https://github.com/openai/CLIP) and Depth Anything V2 in *Cut Me a Trailer*, and [MiniLM](https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2) in *Talk of the Sky*. The networks of *Shape the Wind* and *Rain Ahead* were trained in Java.
 
 The levels, pictures and sounds in *Inferno4j* are from [Freedoom](https://freedoom.github.io); its licence is in [NOTICE](NOTICE).
 
@@ -100,6 +102,7 @@ The levels, pictures and sounds in *Inferno4j* are from [Freedoom](https://freed
 The text and the recordings are under the [Apache License 2.0](LICENSE), except for what belongs to others:
 
 - The llama in the recordings of *Hologram* is from [Caminandes 3: Llamigos](https://studio.blender.org/films/caminandes-3/), © Blender Foundation, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); it is shown changed.
+- The film in the recordings of *Cut Me a Trailer* is [Sprite Fright](https://studio.blender.org/films/sprite-fright/), © Blender Foundation, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); it is shown changed.
 - The parts in the recordings of *Spot the Flaw* are from [VisA](https://github.com/amazon-science/spot-diff), © Amazon, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); they are shown changed.
 - The radar pictures in *Rain Ahead* are made from public data of NOAA, and the map in *Ask the City* from public data of New York City. Neither endorses the demos.
 - The clouds and the lightning in *Next Strike* contain modified EUMETSAT Meteosat data 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). EUMETSAT does not endorse the demo.

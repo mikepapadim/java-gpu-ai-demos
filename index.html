@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI on the GPU, all of it in Java</title>
-<meta name="description" content="Sixteen demos that you can touch, built with OpenJDK, Quarkus, jitNN and TornadoVM.">
+<meta name="description" content="Seventeen demos that you can touch, built with OpenJDK, Quarkus, jitNN and TornadoVM.">
 <meta property="og:title" content="AI on the GPU, all of it in Java">
-<meta property="og:description" content="Sixteen demos that you can touch, built with OpenJDK, Quarkus, jitNN and TornadoVM.">
+<meta property="og:description" content="Seventeen demos that you can touch, built with OpenJDK, Quarkus, jitNN and TornadoVM.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mikepapadim.github.io/java-gpu-ai-demos/">
 <meta property="og:image" content="https://mikepapadim.github.io/java-gpu-ai-demos/media/poster.jpg">
@@ -29,7 +29,7 @@ footer { margin-top: 48px; color: #8c98ad; font-size: 14px; }
 </head>
 <body>
 <h1>AI on the GPU. <em>All of it in Java.</em></h1>
-<p>Sixteen demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.</p>
+<p>Seventeen demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.</p>
 <video src="media/java-ai-stack.mp4" poster="media/poster.jpg" controls muted autoplay loop playsinline></video>
 <h2>The demos</h2>
 <p>Each starts with one command. You need Linux x86-64, an NVIDIA GPU with the CUDA toolkit, and <a href="https://www.jbang.dev/download/">JBang</a>. Inferno4j also runs on Macs with Apple silicon.</p>
@@ -50,7 +50,11 @@ footer { margin-top: 48px; color: #8c98ad; font-size: 14px; }
 <article><a href="https://github.com/mikepapadim/rain-ahead"><img src="media/rain-ahead.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/rain-ahead">Rain Ahead</a></h3><p>Pick a storm, or the radar of right now. A neural network imagines eight possible next hours out of noise.</p><code>jbang rain@mikepapadim/rain-ahead</code></div></article>
 <article><a href="https://github.com/mikepapadim/talk-of-the-sky"><img src="media/talk-of-the-sky.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/talk-of-the-sky">Talk of the Sky</a></h3><p>What the world writes on Bluesky right now, as a night sky. A neural network reads each post, and it lands next to those that mean the same, in any language.</p><code>jbang sky@mikepapadim/talk-of-the-sky</code></div></article>
 <article><a href="https://github.com/mikepapadim/next-strike"><img src="media/next-strike.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/next-strike">Next Strike</a></h3><p>A thunderstorm over Athens, as a satellite saw it: clouds in 3D on a turning Earth, and every place that lightning lit. A forecast is in training.</p><code>jbang strike@mikepapadim/next-strike</code></div></article>
+<article><a href="https://github.com/mikepapadim/cut-me-a-trailer"><img src="media/cut-me-a-trailer.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/cut-me-a-trailer">Cut Me a Trailer</a></h3><p>Name any kind of film, and two seconds later a real one has a trailer for it. One network looks, a language model directs, and the titles stand behind the actors.</p><code>jbang trailer@mikepapadim/cut-me-a-trailer</code></div></article>
 </section>
+<h2 id="cut-me-a-trailer">Cut Me a Trailer, with sound</h2>
+<p>Somebody asks for a cooking show. jitNN finds the shots, jitLLM writes the titles, and TornadoVM runs all of it on one GPU, at real speed. <a href="https://github.com/mikepapadim/cut-me-a-trailer#how-it-works">How it works</a></p>
+<video src="media/cut-me-a-trailer.mp4" poster="media/cut-me-a-trailer.jpg" controls preload="none" playsinline></video>
 <h2 id="inferno4j">Inferno4j, with sound</h2>
 <p>Every picture is ray traced by Java code on the GPU, and a neural network cleans the light. <a href="https://github.com/mikepapadim/inferno4j#how-it-works">How it works</a></p>
 <video src="media/inferno4j.mp4" poster="media/inferno4j.jpg" controls preload="none" playsinline></video>
@@ -64,6 +68,6 @@ footer { margin-top: 48px; color: #8c98ad; font-size: 14px; }
 <div><span><img src="logos/jbang.png" alt=""></span><b><a href="https://www.jbang.dev">JBang</a></b>The start: one command, nothing to clone</div>
 </section>
 <footer><p>Source and details: <a href="https://github.com/mikepapadim/java-gpu-ai-demos">github.com/mikepapadim/java-gpu-ai-demos</a>. More: <a href="https://github.com/beehive-lab/TornadoVM/discussions/1489">curated TornadoVM demos</a>.<br>
-Recordings are real sessions, sped up. Llama: <a href="https://studio.blender.org/films/caminandes-3/">Caminandes 3</a>, © Blender Foundation, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, changed. Parts in Spot the Flaw: <a href="https://github.com/amazon-science/spot-diff">VisA</a>, © Amazon, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, changed. Radar in Rain Ahead: made from public data of NOAA, which does not endorse it. Clouds and lightning in Next Strike: contain modified EUMETSAT Meteosat data 2026, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; EUMETSAT does not endorse it. Talk of the Sky has no connection to Bluesky. Logos belong to their projects, which do not endorse the demos.</p></footer>
+Recordings are real sessions, most of them sped up. Film in Cut Me a Trailer: <a href="https://studio.blender.org/films/sprite-fright/">Sprite Fright</a>, © Blender Foundation, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, changed. Llama: <a href="https://studio.blender.org/films/caminandes-3/">Caminandes 3</a>, © Blender Foundation, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, changed. Parts in Spot the Flaw: <a href="https://github.com/amazon-science/spot-diff">VisA</a>, © Amazon, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, changed. Radar in Rain Ahead: made from public data of NOAA, which does not endorse it. Clouds and lightning in Next Strike: contain modified EUMETSAT Meteosat data 2026, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; EUMETSAT does not endorse it. Talk of the Sky has no connection to Bluesky. Logos belong to their projects, which do not endorse the demos.</p></footer>
 </body>
 </html>
