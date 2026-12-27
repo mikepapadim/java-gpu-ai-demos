@@ -1,10 +1,10 @@
 # AI on the GPU, all of it in Java
 
-Eighteen demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.
+Nineteen demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.
 
 [![A tour of nine of the demos and of the frameworks below them](media/java-ai-stack.gif)](https://mikepapadim.github.io/java-gpu-ai-demos/)
 
-**[Watch the video](https://mikepapadim.github.io/java-gpu-ai-demos/)** (68 seconds, no sound; made before the nine newest demos; [Inferno4j](media/inferno4j.mp4) and [Cut Me a Trailer](media/cut-me-a-trailer.mp4) have their own, with sound), or [download it](media/java-ai-stack.mp4). The recordings are real sessions, most of them sped up.
+**[Watch the video](https://mikepapadim.github.io/java-gpu-ai-demos/)** (68 seconds, no sound; made before the ten newest demos; [Inferno4j](media/inferno4j.mp4) and [Cut Me a Trailer](media/cut-me-a-trailer.mp4) have their own, with sound, and [Any City](media/any-city.mp4) one without), or [download it](media/java-ai-stack.mp4). The recordings are real sessions, most of them sped up.
 
 ## The demos
 
@@ -41,6 +41,9 @@ Click one for its source and how it works.
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/cut-me-a-trailer"><img src="media/cut-me-a-trailer.gif" alt="Cut Me a Trailer" width="100%"></a><br><b><a href="https://github.com/mikepapadim/cut-me-a-trailer">Cut Me a Trailer</a></b><br>Name any kind of film, and two seconds later a real one has a trailer for it. One network looks, a language model directs, the titles stand behind the actors, and a voice on the CPU reads them.<br><code>jbang trailer@mikepapadim/cut-me-a-trailer</code></td>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/darkroom"><img src="media/darkroom.gif" alt="Darkroom" width="100%"></a><br><b><a href="https://github.com/mikepapadim/darkroom">Darkroom</a></b><br>Describe a photograph, and watch it develop: rough and red first, then sharp, at 1024 x 1024. Or make four drafts and print the best one large. Then change it by a sentence: "make it winter". The image model FLUX.2 klein 4B, run by Java. A language model on the CPU helps with the words.<br><code>jbang darkroom@mikepapadim</code></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/any-city"><img src="media/any-city.gif" alt="Any City" width="100%"></a><br><b><a href="https://github.com/mikepapadim/any-city">Any City</a></b><br>Type "Paris, an hour before sunset", and it rises. Java reads the buildings of any city out of a public map of 278 GB, neural networks guess the heights that nobody has mapped, and the GPU traces the sun through the streets.<br><code>jbang anycity@mikepapadim/any-city</code></td>
+</tr>
 </table>
 
 ## Run one
@@ -61,6 +64,7 @@ Apple silicon: the Metal driver is included in most of them, and [Inferno4j](htt
 | | | |
 |---|---|---|
 | <img src="logos/quarkus.svg" height="36" alt=""> <img src="logos/micronaut.png" height="36" alt=""> | [Quarkus](https://quarkus.io), [Micronaut](https://micronaut.io) | The web app: pages and live WebSockets |
+| Parquet | [Hardwood](https://github.com/hardwood-hq/hardwood) | The data: reads only the needed parts of Parquet files, also over the web |
 | <img src="logos/langchain4j.png" height="36" alt=""> <img src="logos/jinfer.png" height="36" alt=""> | [LangChain4j](https://docs.langchain4j.dev), jinfer, [jitLLM](https://github.com/beehive-lab/jitllm) | The language models, inside the same process |
 | <img src="logos/jitnn.svg" height="36" alt=""> | [jitNN](https://github.com/beestream-ai/jitNN) | The neural networks and classical machine learning: building, training, running |
 | <img src="logos/tornadovm.png" height="36" alt=""> | [TornadoVM](https://github.com/beehive-lab/TornadoVM) | The GPU: compiles Java methods to GPU kernels while the program runs |
@@ -89,8 +93,9 @@ Which demo uses what:
 | [Next Strike](https://github.com/mikepapadim/next-strike) | OpenJDK, Quarkus, TornadoVM, jitNN |
 | [Cut Me a Trailer](https://github.com/mikepapadim/cut-me-a-trailer) | OpenJDK, Quarkus, LangChain4j, jitLLM, jitNN, TornadoVM, [jinfer](https://github.com/qxoticai/qxotic) |
 | [Darkroom](https://github.com/mikepapadim/darkroom) | OpenJDK, Quarkus, LangChain4j, jitNN, TornadoVM, [jinfer](https://github.com/qxoticai/qxotic) |
+| [Any City](https://github.com/mikepapadim/any-city) | OpenJDK, Quarkus, [Hardwood](https://github.com/hardwood-hq/hardwood), LangChain4j, jitNN, TornadoVM, [jinfer](https://github.com/qxoticai/qxotic) |
 
-In *Hologram*, the network was trained by others in Python ([Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2)); Java runs it. The same is true of [DINOv2](https://github.com/facebookresearch/dinov2) in *Spot the Flaw*, [Qwen3](https://github.com/QwenLM/Qwen3) in *Ask the City*, *Cut Me a Trailer* and *Darkroom*, [FLUX.2 klein](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) in *Darkroom*, [CLIP](https://github.com/openai/CLIP), Depth Anything V2 and [Inflect](https://github.com/owenawsong/Inflect) in *Cut Me a Trailer*, and [MiniLM](https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2) in *Talk of the Sky*. The networks of *Shape the Wind* and *Rain Ahead* were trained in Java.
+In *Hologram*, the network was trained by others in Python ([Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2)); Java runs it. The same is true of [DINOv2](https://github.com/facebookresearch/dinov2) in *Spot the Flaw*, [Qwen3](https://github.com/QwenLM/Qwen3) in *Ask the City*, *Cut Me a Trailer* and *Darkroom*, Qwen3.5 in *Any City*, [FLUX.2 klein](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) in *Darkroom*, [CLIP](https://github.com/openai/CLIP), Depth Anything V2 and [Inflect](https://github.com/owenawsong/Inflect) in *Cut Me a Trailer*, and [MiniLM](https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2) in *Talk of the Sky*. The networks of *Shape the Wind* and *Rain Ahead*, and those for heights in *Any City*, were trained in Java.
 
 The levels, pictures and sounds in *Inferno4j* are from [Freedoom](https://freedoom.github.io); its licence is in [NOTICE](NOTICE).
 
@@ -109,6 +114,7 @@ The text and the recordings are under the [Apache License 2.0](LICENSE), except 
 - The radar pictures in *Rain Ahead* are made from public data of NOAA, and the map in *Ask the City* from public data of New York City. Neither endorses the demos.
 - The clouds and the lightning in *Next Strike* contain modified EUMETSAT Meteosat data 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). EUMETSAT does not endorse the demo.
 - *Talk of the Sky* shows public posts without names, and has no connection to Bluesky.
+- The buildings in *Any City* are © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) and [Overture Maps Foundation](https://docs.overturemaps.org/attribution/), under the [ODbL](https://opendatacommons.org/licenses/odbl/1-0/).
 - The pictures in *Darkroom* are AI-generated. The demo has no connection to Black Forest Labs.
 - *Under the Wave off Kanagawa* by Hokusai and *The Starry Night* by Van Gogh are in the public domain.
 - The logos belong to their projects and only show what the demos are built with. These projects do not endorse the demos.
