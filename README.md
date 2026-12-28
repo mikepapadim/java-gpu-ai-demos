@@ -1,10 +1,10 @@
 # AI on the GPU, all of it in Java
 
-Twenty demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.
+Twenty-one demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.
 
 [![A tour of nine of the demos and of the frameworks below them](media/java-ai-stack.gif)](https://mikepapadim.github.io/java-gpu-ai-demos/)
 
-**[Watch the video](https://mikepapadim.github.io/java-gpu-ai-demos/)** (68 seconds, no sound; made before the eleven newest demos; [Inferno4j](media/inferno4j.mp4) and [Cut Me a Trailer](media/cut-me-a-trailer.mp4) have their own, with sound, and [Any City](media/any-city.mp4) and [Tower Catch](media/tower-catch.mp4) without), or [download it](media/java-ai-stack.mp4). The recordings are real sessions, most of them sped up.
+**[Watch the video](https://mikepapadim.github.io/java-gpu-ai-demos/)** (68 seconds, no sound; made before the twelve newest demos; [Inferno4j](media/inferno4j.mp4) and [Cut Me a Trailer](media/cut-me-a-trailer.mp4) have their own, with sound, and [Any City](media/any-city.mp4) and [Tower Catch](media/tower-catch.mp4) without), or [download it](media/java-ai-stack.mp4). The recordings are real sessions, most of them sped up.
 
 ## The demos
 
@@ -44,6 +44,7 @@ Click one for its source and how it works.
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/any-city"><img src="media/any-city.gif" alt="Any City" width="100%"></a><br><b><a href="https://github.com/mikepapadim/any-city">Any City</a></b><br>Type "Paris, an hour before sunset", and it rises. Java reads the buildings of any city out of a public map of 278 GB, neural networks guess the heights that nobody has mapped, and the GPU traces the sun through the streets.<br><code>jbang anycity@mikepapadim/any-city</code></td>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/tower-catch"><img src="media/tower-catch.gif" alt="Tower Catch" width="100%"></a><br><b><a href="https://github.com/mikepapadim/tower-catch">Tower Catch</a></b><br>Launch a Starship, and catch both of its stages with the arms of the tower. Two neural networks fly them, the GPU flies thousands of possible futures ahead, and it draws the fire and the real sky. Then switch off some engines.<br><code>jbang catch@mikepapadim/tower-catch</code></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/tiny-digits"><img src="media/tiny-digits.gif" alt="Tiny Digits" width="100%"></a><br><b><a href="https://github.com/mikepapadim/tiny-digits">Tiny Digits</a></b><br>One short Java method reads your handwriting. The text in the middle of it is everything it has learned. Press a button, and thousands of random texts learn to read on the GPU while you watch.<br><code>jbang tiny@mikepapadim/tiny-digits</code></td>
 </tr>
 </table>
 
@@ -96,6 +97,7 @@ Which demo uses what:
 | [Darkroom](https://github.com/mikepapadim/darkroom) | OpenJDK, Quarkus, LangChain4j, jitNN, TornadoVM, [jinfer](https://github.com/qxoticai/qxotic) |
 | [Any City](https://github.com/mikepapadim/any-city) | OpenJDK, Quarkus, [Hardwood](https://github.com/hardwood-hq/hardwood), LangChain4j, jitNN, TornadoVM, [jinfer](https://github.com/qxoticai/qxotic) |
 | [Tower Catch](https://github.com/mikepapadim/tower-catch) | OpenJDK, Quarkus, LangChain4j, jitNN, TornadoVM, [jinfer](https://github.com/qxoticai/qxotic) |
+| [Tiny Digits](https://github.com/mikepapadim/tiny-digits) | OpenJDK, Quarkus, jitNN, TornadoVM |
 
 In *Hologram*, the network was trained by others in Python ([Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2)); Java runs it. The same is true of [DINOv2](https://github.com/facebookresearch/dinov2) in *Spot the Flaw*, [Qwen3](https://github.com/QwenLM/Qwen3) in *Ask the City*, *Cut Me a Trailer* and *Darkroom*, Qwen3.5 in *Any City* and *Tower Catch*, [FLUX.2 klein](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) in *Darkroom*, [CLIP](https://github.com/openai/CLIP), Depth Anything V2 and [Inflect](https://github.com/owenawsong/Inflect) in *Cut Me a Trailer*, and [MiniLM](https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2) in *Talk of the Sky*. The networks of *Shape the Wind* and *Rain Ahead*, those for heights in *Any City* and the pilots in *Tower Catch* were trained in Java.
 
@@ -118,6 +120,7 @@ The text and the recordings are under the [Apache License 2.0](LICENSE), except 
 - *Talk of the Sky* shows public posts without names, and has no connection to Bluesky.
 - The buildings in *Any City* are © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) and [Overture Maps Foundation](https://docs.overturemaps.org/attribution/), under the [ODbL](https://opendatacommons.org/licenses/odbl/1-0/).
 - The stars in *Tower Catch* are from the [HYG database](https://codeberg.org/astronexus/hyg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and the Milky Way is from [NASA's Deep Star Maps 2020](https://svs.gsfc.nasa.gov/4851). The demo has no connection to SpaceX or NASA.
+- *Tiny Digits* is after [an idea by Miles Cranmer](https://x.com/MilesCranmer/status/2137236204248764563), who did it in 154 bytes of Python.
 - The pictures in *Darkroom* are AI-generated. The demo has no connection to Black Forest Labs.
 - *Under the Wave off Kanagawa* by Hokusai and *The Starry Night* by Van Gogh are in the public domain.
 - The logos belong to their projects and only show what the demos are built with. These projects do not endorse the demos.

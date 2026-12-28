@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI on the GPU, all of it in Java</title>
-<meta name="description" content="Twenty demos that you can touch, built with OpenJDK, Quarkus, jitNN and TornadoVM.">
+<meta name="description" content="Twenty-one demos that you can touch, built with OpenJDK, Quarkus, jitNN and TornadoVM.">
 <meta property="og:title" content="AI on the GPU, all of it in Java">
-<meta property="og:description" content="Twenty demos that you can touch, built with OpenJDK, Quarkus, jitNN and TornadoVM.">
+<meta property="og:description" content="Twenty-one demos that you can touch, built with OpenJDK, Quarkus, jitNN and TornadoVM.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mikepapadim.github.io/java-gpu-ai-demos/">
 <meta property="og:image" content="https://mikepapadim.github.io/java-gpu-ai-demos/media/poster.jpg">
@@ -29,7 +29,7 @@ footer { margin-top: 48px; color: #8c98ad; font-size: 14px; }
 </head>
 <body>
 <h1>AI on the GPU. <em>All of it in Java.</em></h1>
-<p>Twenty demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.</p>
+<p>Twenty-one demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.</p>
 <video src="media/java-ai-stack.mp4" poster="media/poster.jpg" controls muted autoplay loop playsinline></video>
 <h2>The demos</h2>
 <p>Each starts with one command. You need Linux x86-64, an NVIDIA GPU with the CUDA toolkit, and <a href="https://www.jbang.dev/download/">JBang</a>. Inferno4j also runs on Macs with Apple silicon.</p>
@@ -54,6 +54,7 @@ footer { margin-top: 48px; color: #8c98ad; font-size: 14px; }
 <article><a href="https://github.com/mikepapadim/darkroom"><img src="media/darkroom.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/darkroom">Darkroom</a></h3><p>Describe a photograph, and watch it develop: rough and red first, then sharp, at 1024 x 1024. Or make four drafts and print the best one large. Then change it by a sentence: "make it winter". The image model FLUX.2 klein 4B, run by Java. A language model on the CPU helps with the words.</p><code>jbang darkroom@mikepapadim</code></div></article>
 <article><a href="https://github.com/mikepapadim/any-city"><img src="media/any-city.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/any-city">Any City</a></h3><p>Type "Paris, an hour before sunset", and it rises. Java reads the buildings of any city out of a public map of 278 GB, neural networks guess the heights that nobody has mapped, and the GPU traces the sun through the streets.</p><code>jbang anycity@mikepapadim/any-city</code></div></article>
 <article><a href="https://github.com/mikepapadim/tower-catch"><img src="media/tower-catch.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/tower-catch">Tower Catch</a></h3><p>Launch a Starship, and catch both of its stages with the arms of the tower. Two neural networks fly them, the GPU flies thousands of possible futures ahead, and it draws the fire and the real sky. Then switch off some engines.</p><code>jbang catch@mikepapadim/tower-catch</code></div></article>
+<article><a href="https://github.com/mikepapadim/tiny-digits"><img src="media/tiny-digits.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/tiny-digits">Tiny Digits</a></h3><p>One short Java method reads your handwriting. The text in the middle of it is everything it has learned. Press a button, and thousands of random texts learn to read on the GPU while you watch. After <a href="https://x.com/MilesCranmer/status/2137236204248764563">an idea by Miles Cranmer</a>.</p><code>jbang tiny@mikepapadim/tiny-digits</code></div></article>
 </section>
 <h2 id="tower-catch">Tower Catch, without sound</h2>
 <p>Liftoff, staging, a booster with three dead engines in the arms, and a day later the Ship. Networks trained with jitNN fly, and TornadoVM computes the flight, the futures and every ray. A film by the kernels of the demo, not at their live speed. <a href="https://github.com/mikepapadim/tower-catch#how-well-it-flies">How well it flies</a></p>
