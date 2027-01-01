@@ -1,10 +1,10 @@
 # AI on the GPU, all of it in Java
 
-Twenty-two demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.
+Twenty-three demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.
 
 [![A tour of nine of the demos and of the frameworks below them](media/java-ai-stack.gif)](https://mikepapadim.github.io/java-gpu-ai-demos/)
 
-**[Watch the video](https://mikepapadim.github.io/java-gpu-ai-demos/)** (68 seconds, no sound; made before the thirteen newest demos; [Inferno4j](media/inferno4j.mp4) and [Cut Me a Trailer](media/cut-me-a-trailer.mp4) have their own, with sound, and [Any City](media/any-city.mp4), [Tower Catch](media/tower-catch.mp4) and [Time Will Tell](media/time-will-tell.mp4) without), or [download it](media/java-ai-stack.mp4). The recordings are real sessions, most of them sped up.
+**[Watch the video](https://mikepapadim.github.io/java-gpu-ai-demos/)** (68 seconds, no sound; made before the fourteen newest demos; [Inferno4j](media/inferno4j.mp4) and [Cut Me a Trailer](media/cut-me-a-trailer.mp4) have their own, with sound, and [Any City](media/any-city.mp4), [Tower Catch](media/tower-catch.mp4), [Time Will Tell](media/time-will-tell.mp4) and [Crossed Curves](media/crossed-curves.mp4) without), or [download it](media/java-ai-stack.mp4). The recordings are real sessions, most of them sped up.
 
 ## The demos
 
@@ -48,6 +48,7 @@ Click one for its source and how it works.
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/mikepapadim/time-will-tell"><img src="media/time-will-tell.gif" alt="Time Will Tell" width="100%"></a><br><b><a href="https://github.com/mikepapadim/time-will-tell">Time Will Tell</a></b><br>Nine neural networks learn from 8,873 patients who lives how long, although nobody knows it for a third of them. Watch them sort the dots, then change the age of a patient, and the curve of their chances bends.<br><code>jbang tell@mikepapadim</code></td>
+<td width="33%" valign="top"><a href="https://github.com/mikepapadim/crossed-curves"><img src="media/crossed-curves.gif" alt="Crossed Curves" width="100%"></a><br><b><a href="https://github.com/mikepapadim/crossed-curves">Crossed Curves</a></b><br>The smoothed hazards of a clinical trial cross. Real, or chance? Java simulates thousands of trials like it in a fraction of a second, and the answer moves with the sliders. Checked against R, and it also runs without a GPU.<br><code>jbang crossed@mikepapadim</code></td>
 </tr>
 </table>
 
@@ -59,7 +60,7 @@ With [JBang](https://www.jbang.dev/download/), without cloning anything. For exa
 jbang hologram@mikepapadim/hologram
 ```
 
-Then open the address that it prints. You need Linux x86-64, an NVIDIA GPU with its driver, and the CUDA toolkit. The README of each demo says which
+Then open the address that it prints. You need Linux x86-64, an NVIDIA GPU with its driver, and the CUDA toolkit. *Crossed Curves* also runs without the GPU. The README of each demo says which
 versions, and what it downloads. JBang fetches the JDK. TornadoVM comes from Maven Central, so there is no SDK to install.
 
 Apple silicon: the Metal driver is included in most of them, and [Inferno4j](https://github.com/mikepapadim/inferno4j) is tested on an M4 Pro. *Darkroom* has no Mac version yet, and the other newer demos have not been tested on a Mac. Reports are welcome.
@@ -102,6 +103,7 @@ Which demo uses what:
 | [Tower Catch](https://github.com/mikepapadim/tower-catch) | OpenJDK, Quarkus, LangChain4j, jitNN, TornadoVM, [jinfer](https://github.com/qxoticai/qxotic) |
 | [Tiny Digits](https://github.com/mikepapadim/tiny-digits) | OpenJDK, Quarkus, jitNN, TornadoVM |
 | [Time Will Tell](https://github.com/mikepapadim/time-will-tell) | OpenJDK, Quarkus, jitNN, TornadoVM |
+| [Crossed Curves](https://github.com/mikepapadim/crossed-curves) | OpenJDK, Quarkus, jitNN, TornadoVM |
 
 In *Hologram*, the network was trained by others in Python ([Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2)); Java runs it. The same is true of [DINOv2](https://github.com/facebookresearch/dinov2) in *Spot the Flaw*, [Qwen3](https://github.com/QwenLM/Qwen3) in *Ask the City*, *Cut Me a Trailer* and *Darkroom*, Qwen3.5 in *Any City* and *Tower Catch*, [FLUX.2 klein](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) in *Darkroom*, [CLIP](https://github.com/openai/CLIP), Depth Anything V2 and [Inflect](https://github.com/owenawsong/Inflect) in *Cut Me a Trailer*, and [MiniLM](https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2) in *Talk of the Sky*. The networks of *Shape the Wind* and *Rain Ahead*, those for heights in *Any City* and the pilots in *Tower Catch* were trained in Java.
 
@@ -126,6 +128,7 @@ The text and the recordings are under the [Apache License 2.0](LICENSE), except 
 - The stars in *Tower Catch* are from the [HYG database](https://codeberg.org/astronexus/hyg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and the Milky Way is from [NASA's Deep Star Maps 2020](https://svs.gsfc.nasa.gov/4851). The demo has no connection to SpaceX or NASA.
 - *Tiny Digits* is after [an idea by Miles Cranmer](https://x.com/MilesCranmer/status/2137236204248764563), who did it in 154 bytes of Python.
 - *Time Will Tell* follows [pycox](https://github.com/havakv/pycox) by Håvard Kvamme, and shows patients of the SUPPORT study (1995) from the repository of [DeepSurv](https://github.com/jaredleekatzman/DeepSurv). It is not medical advice.
+- *Crossed Curves* follows a [published study](https://github.com/AstraZeneca/smoothed-hazard-simulation-external) by AstraZeneca. It is an independent project, not affiliated with or endorsed by AstraZeneca, and not a validated system for medical decisions.
 - The pictures in *Darkroom* are AI-generated. The demo has no connection to Black Forest Labs.
 - *Under the Wave off Kanagawa* by Hokusai and *The Starry Night* by Van Gogh are in the public domain.
 - The logos belong to their projects and only show what the demos are built with. These projects do not endorse the demos.

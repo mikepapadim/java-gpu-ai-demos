@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI on the GPU, all of it in Java</title>
-<meta name="description" content="Twenty-two demos that you can touch, built with OpenJDK, Quarkus, jitNN and TornadoVM.">
+<meta name="description" content="Twenty-three demos that you can touch, built with OpenJDK, Quarkus, jitNN and TornadoVM.">
 <meta property="og:title" content="AI on the GPU, all of it in Java">
-<meta property="og:description" content="Twenty-two demos that you can touch, built with OpenJDK, Quarkus, jitNN and TornadoVM.">
+<meta property="og:description" content="Twenty-three demos that you can touch, built with OpenJDK, Quarkus, jitNN and TornadoVM.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mikepapadim.github.io/java-gpu-ai-demos/">
 <meta property="og:image" content="https://mikepapadim.github.io/java-gpu-ai-demos/media/poster.jpg">
@@ -29,10 +29,10 @@ footer { margin-top: 48px; color: #8c98ad; font-size: 14px; }
 </head>
 <body>
 <h1>AI on the GPU. <em>All of it in Java.</em></h1>
-<p>Twenty-two demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.</p>
+<p>Twenty-three demos that you can touch. The web server, the neural networks and the code on the GPU are all Java, in one process.</p>
 <video src="media/java-ai-stack.mp4" poster="media/poster.jpg" controls muted autoplay loop playsinline></video>
 <h2>The demos</h2>
-<p>Each starts with one command. You need Linux x86-64, an NVIDIA GPU with the CUDA toolkit, and <a href="https://www.jbang.dev/download/">JBang</a>. Inferno4j also runs on Macs with Apple silicon.</p>
+<p>Each starts with one command. You need Linux x86-64, an NVIDIA GPU with the CUDA toolkit, and <a href="https://www.jbang.dev/download/">JBang</a>. Crossed Curves also runs without the GPU, and Inferno4j on Macs with Apple silicon.</p>
 <section class="demos">
 <article><a href="https://github.com/mikepapadim/jhive"><img src="media/jhive.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/jhive">jHive</a></h3><p>A million particles. Draw a shape and they become it, or type a wish and a language model in the same process moves them.</p><code>jbang jhive@mikepapadim/jhive</code></div></article>
 <article><a href="https://github.com/mikepapadim/hologram"><img src="media/hologram.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/hologram">Hologram</a></h3><p>Your webcam in 3D. A neural network looks at an ordinary picture and sees how far away everything is.</p><code>jbang hologram@mikepapadim/hologram</code></div></article>
@@ -56,7 +56,11 @@ footer { margin-top: 48px; color: #8c98ad; font-size: 14px; }
 <article><a href="https://github.com/mikepapadim/tower-catch"><img src="media/tower-catch.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/tower-catch">Tower Catch</a></h3><p>Launch a Starship, and catch both of its stages with the arms of the tower. Two neural networks fly them, the GPU flies thousands of possible futures ahead, and it draws the fire and the real sky. Then switch off some engines.</p><code>jbang catch@mikepapadim/tower-catch</code></div></article>
 <article><a href="https://github.com/mikepapadim/tiny-digits"><img src="media/tiny-digits.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/tiny-digits">Tiny Digits</a></h3><p>One short Java method reads your handwriting. The text in the middle of it is everything it has learned. Press a button, and thousands of random texts learn to read on the GPU while you watch. After <a href="https://x.com/MilesCranmer/status/2137236204248764563">an idea by Miles Cranmer</a>.</p><code>jbang tiny@mikepapadim/tiny-digits</code></div></article>
 <article><a href="https://github.com/mikepapadim/time-will-tell"><img src="media/time-will-tell.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/time-will-tell">Time Will Tell</a></h3><p>Nine neural networks learn from 8,873 patients who lives how long, although nobody knows it for a third of them. Watch them sort the dots, then change the age of a patient, and the curve of their chances bends. After <a href="https://github.com/havakv/pycox">pycox</a>.</p><code>jbang tell@mikepapadim</code></div></article>
+<article><a href="https://github.com/mikepapadim/crossed-curves"><img src="media/crossed-curves.gif" alt="" loading="lazy"></a><div><h3><a href="https://github.com/mikepapadim/crossed-curves">Crossed Curves</a></h3><p>The smoothed hazards of a clinical trial cross. Real, or chance? Java simulates thousands of trials like it in a fraction of a second, and the answer moves with the sliders. Checked against R, and it also runs without a GPU. After a <a href="https://github.com/AstraZeneca/smoothed-hazard-simulation-external">published study</a> by AstraZeneca, which neither made nor endorses it.</p><code>jbang crossed@mikepapadim</code></div></article>
 </section>
+<h2 id="crossed-curves">Crossed Curves, without sound</h2>
+<p>A simulated trial is opened and compared with 10,000 others, then sliders change the size of a planned one. TornadoVM draws the patients and smooths the hazards on the GPU. Recorded at real speed. <a href="https://github.com/mikepapadim/crossed-curves/blob/main/VALIDATION.md">Our numbers beside those of R</a></p>
+<video src="media/crossed-curves.mp4" poster="media/crossed-curves.jpg" controls muted preload="none" playsinline></video>
 <h2 id="time-will-tell">Time Will Tell, without sound</h2>
 <p>8,873 patients over five years, and nine networks that learn when. jitNN trains them, and TornadoVM compares all patients with each other on the GPU. A film from the data of a real session, not at live speed. <a href="https://github.com/mikepapadim/time-will-tell/blob/main/media/time-will-tell.mp4">The page itself, at real speed</a></p>
 <video src="media/time-will-tell.mp4" poster="media/time-will-tell.jpg" controls muted preload="none" playsinline></video>
